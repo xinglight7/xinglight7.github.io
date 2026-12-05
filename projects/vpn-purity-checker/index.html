@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="VPN / IP 纯度检测工具：检测出口信誉、DNS/IPv6 泄漏、Claude 网络入口和直连网速。" />
+    <meta name="theme-color" content="#08090d" />
+    <title>VPN / IP Purity Checker · XingLight</title>
+    <link rel="icon" href="app_icon.png" type="image/png" />
+    <link rel="stylesheet" href="../../assets/style.css" />
+    <link rel="stylesheet" href="project.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="project-topbar">
+      <a href="../../index.html" class="project-back">← 返回个人主页</a>
+      <a
+        href="https://github.com/xinglight7/xinglight7.github.io"
+        class="project-repo"
+        target="_blank"
+        rel="noreferrer"
+      >
+        GitHub Repository ↗
+      </a>
+    </header>
+
+    <main>
+      <section class="project-hero">
+        <div class="project-icon-wrap">
+          <img src="app_icon.png" alt="VPN / IP 纯度检测工具图标" />
+        </div>
+        <div class="project-hero-copy">
+          <div class="project-pill">PYTHON · WINDOWS · V1.3</div>
+          <h1>VPN / IP<br /><span>Purity Checker</span></h1>
+          <p>
+            检查 VPN 出口 IP 信誉、代理与 Tor 标记、DNS/IPv6 风险、
+            Claude 网络入口，以及关闭 VPN 后的原始网络速度。
+          </p>
+          <div class="project-actions">
+            <a class="primary-button" href="downloads/VPN-Purity-Checker-Portable.zip" download>
+              <span>下载 Windows 便携版</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+              </svg>
+            </a>
+            <a class="secondary-button" href="vpn_purity_checker.pyw">查看源码</a>
+          </div>
+          <p class="project-size-note">便携版包含运行环境 · 无需安装 Python · 约 16 MB</p>
+        </div>
+      </section>
+
+      <section class="project-content">
+        <div class="project-section-title">
+          <span>01 / FEATURES</span>
+          <h2>它能检查什么</h2>
+        </div>
+        <div class="project-feature-grid">
+          <article>
+            <b>IP Reputation</b>
+            <h3>IP 信誉</h3>
+            <p>汇总 IPQuery、ProxyCheck 和 Scamalytics 的风险、代理、VPN、Tor 与黑名单信息。</p>
+          </article>
+          <article>
+            <b>Leak Check</b>
+            <h3>DNS / IPv6</h3>
+            <p>检查 DNS 解析位置是否与出口国家一致，并确认是否存在 IPv6 分流风险。</p>
+          </article>
+          <article>
+            <b>Claude</b>
+            <h3>Claude 网络入口</h3>
+            <p>识别 Claude 页面是否出现 Cloudflare 人机验证、地区限制或 API 连接异常。</p>
+          </article>
+          <article>
+            <b>Speed</b>
+            <h3>直连测速</h3>
+            <p>关闭 VPN/TUN 后测试延迟、5 MB 下载和 1 MB 上传，绕过系统代理。</p>
+          </article>
+        </div>
+
+        <div class="project-info-grid">
+          <article class="project-terminal">
+            <div class="terminal-head">
+              <span></span><span></span><span></span>
+              <small>quick-start</small>
+            </div>
+            <pre><code><span>1.</span> 解压下载的 ZIP
+<span>2.</span> 双击 Start.cmd
+<span>3.</span> 自动读取系统代理
+<span>4.</span> 点击“开始检测”
+<span>5.</span> 查看 IP、DNS、Claude 和测速结果</code></pre>
+          </article>
+
+          <article class="project-note">
+            <span>IMPORTANT</span>
+            <h3>检测能力有边界</h3>
+            <p>
+              网站可访问不代表 Claude 账号一定安全。Anthropic 内部账号风控、
+              设备指纹和使用历史无法通过公开接口查询。
+            </p>
+            <p>
+              本工具不会登录 Claude、创建账号、绕过验证码或修改 VPN 配置。
+            </p>
+          </article>
+        </div>
+
+        <div class="project-section-title">
+          <span>02 / SOURCE</span>
+          <h2>项目文件</h2>
+        </div>
+        <div class="project-files">
+          <a href="vpn_purity_checker.pyw">vpn_purity_checker.pyw <span>主程序</span></a>
+          <a href="README.md">README.md <span>安装与说明</span></a>
+          <a href="LICENSE">LICENSE <span>MIT License</span></a>
+          <a href="app_icon.png">app_icon.png <span>应用图标</span></a>
+          <a href="downloads/VPN-Purity-Checker-Portable.zip">Windows Portable ZIP <span>下载</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="project-footer">
+      <span>Built by 星辉 / XingLight</span>
+      <a href="../../index.html">返回个人主页 →</a>
+    </footer>
+  </body>
+</html>

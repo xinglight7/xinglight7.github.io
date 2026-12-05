@@ -19,11 +19,11 @@ window.PROFILE = {
   aboutOne:
     "一个苦逼大学生，喜欢在课业之外折腾代码、Linux 和各种工具有关的东西。",
   aboutTwo:
-    "目前正在学习 C++，暂时没有公开项目。比起把履历写得很满，更想先把手里的东西真正做出来。",
+    "目前正在学习 C++，也在把日常折腾的工具整理成真正的项目。比起把履历写得很满，更想先把手里的东西做出来。",
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 0,
+    repos: 1,
     followers: 0,
     stars: 0,
   },
@@ -40,8 +40,24 @@ window.PROFILE = {
     { label: "GitHub / xinglight7", url: "https://github.com/xinglight7" },
     { label: "Email", url: "mailto:xinglight7@gmail.com" },
   ],
-  projects: [],
+  projects: [
+    {
+      title: "VPN / IP Purity Checker",
+      description:
+        "检查 VPN 出口信誉、DNS/IPv6 泄漏、Claude 网络入口与直连网速的 Windows 工具。",
+      language: "Python",
+      stars: "0",
+      url: "projects/vpn-purity-checker/",
+      accent: "cyan",
+    },
+  ],
   activity: [
+    {
+      date: "最近",
+      title: "发布 VPN / IP 纯度检测工具",
+      description: "整理了公开信誉、Claude 连通性和直连测速功能。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "开始制作个人主页",
