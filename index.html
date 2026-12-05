@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="星辉（XingLight）的个人主页，正在学习 C++、Linux 和网络工具。"
+    />
+    <meta name="theme-color" content="#08090d" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="星辉 XingLight · Developer Profile" />
+    <meta property="og:description" content="一个懒懒的大学生，偶尔认真写点代码。" />
+    <meta property="og:image" content="https://xinglight7.github.io/assets/avatar.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <title>星辉 XingLight · Developer Profile</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="config.js" defer></script>
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name" data-profile="brand">XINGLIGHT.DEV</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#about" data-nav>关于</a>
+        <a href="#projects" data-nav>项目</a>
+        <a href="#activity" data-nav>动态</a>
+        <a href="#contact" data-nav>联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="切换主题">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"></path>
+          </svg>
+        </button>
+        <a class="github-button" data-link="github" href="#" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.2c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.4 9.4 0 0 1 12 6.9a9.4 9.4 0 0 1 2.5.35c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.8 0 .27.18.59.69.49A10.2 10.2 0 0 0 22 12.2C22 6.58 17.52 2 12 2Z"></path>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span data-profile="status">休眠中</span>
+          </div>
+          <p class="hero-kicker">Hello, I am</p>
+          <h1><span data-profile="name">星辉</span><span class="accent-dot">.</span></h1>
+          <p class="handle-line">
+            <span data-profile="handle">@xinglight7</span>
+            <span class="handle-separator">/</span>
+            <span data-profile="role">Student · C++ Learner</span>
+          </p>
+          <p class="hero-description" data-profile="bio">
+            一个懒懒的大学生，偶尔认真写点代码。
+          </p>
+          <div class="profile-meta">
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+              <span data-profile="location">中国 · CN</span>
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+              <span data-profile="email">xinglight7@gmail.com</span>
+            </span>
+          </div>
+          <div class="hero-buttons">
+            <a class="primary-button" data-link="github" href="#" target="_blank" rel="noreferrer">
+              <span>访问 GitHub</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <button class="secondary-button" id="copyEmail" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                <path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"></path>
+              </svg>
+              复制邮箱
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="个人资料卡">
+          <div class="avatar-orbit">
+            <div class="orbit-ring"></div>
+            <div class="avatar-frame">
+              <img src="assets/avatar.jpg" alt="星辉的个人头像" id="profileAvatar" />
+            </div>
+            <div class="online-badge">
+              <span></span>
+              ONLINE
+            </div>
+          </div>
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="window-dot red"></span>
+              <span class="window-dot yellow"></span>
+              <span class="window-dot green"></span>
+              <span class="window-title">profile.js</span>
+            </div>
+            <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green" data-code="name">"星辉"</span>,
+  focus: <span class="code-green" data-code="focus">"C++ / Linux / 折腾"</span>,
+  learning: <span class="code-green" data-code="learning">"C++"</span>,
+  motto: <span class="code-green" data-code="motto">"先让它跑起来。"</span>
+};</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics section-shell reveal" aria-label="个人数据">
+        <article class="metric-card">
+          <span class="metric-label">公开仓库</span>
+          <strong data-metric="repos">0</strong>
+          <span class="metric-note">Public repositories</span>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">关注者</span>
+          <strong data-metric="followers">0</strong>
+          <span class="metric-note">GitHub followers</span>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">加入 GitHub</span>
+          <strong data-profile="joined">2024</strong>
+          <span class="metric-note">Member since</span>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">正在学习</span>
+          <strong class="metric-text" data-profile="learning">C++</strong>
+          <span class="metric-note">Currently learning</span>
+        </article>
+      </section>
+
+      <section class="section-shell split-section" id="about">
+        <div class="section-heading reveal">
+          <span class="section-index">01</span>
+          <div>
+            <p class="section-kicker">ABOUT ME</p>
+            <h2>保持好奇，持续构建</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <article class="glass-panel about-copy reveal">
+            <p data-profile="aboutOne">
+              一个苦逼大学生，喜欢在课业之外折腾代码、Linux 和各种工具有关的东西。
+            </p>
+            <p data-profile="aboutTwo">
+              比起只停留在想法阶段，我更愿意动手做原型，从实践中学习，把复杂问题拆成可以一步步解决的小问题。
+            </p>
+            <div class="about-links" id="socialLinks"></div>
+          </article>
+          <article class="glass-panel terminal-card reveal">
+            <div class="terminal-head">
+              <span></span><span></span><span></span>
+              <small>zsh — 80×24</small>
+            </div>
+            <div class="terminal-body">
+              <p><b>~</b> <span>whoami</span></p>
+              <p class="terminal-output" data-profile="terminalName">XingLight</p>
+              <p><b>~</b> <span>cat current-focus.txt</span></p>
+              <p class="terminal-output" data-profile="focus">C++ / Linux / 折腾</p>
+              <p><b>~</b> <span>git status</span></p>
+              <p class="terminal-output success">On branch main · building something new</p>
+              <p class="terminal-prompt"><b>~</b> <span class="cursor">▋</span></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell skills-section">
+        <div class="section-heading compact reveal">
+          <span class="section-index">02</span>
+          <div>
+            <p class="section-kicker">TOOLBOX</p>
+            <h2>技术栈</h2>
+          </div>
+        </div>
+        <div class="skill-cloud reveal" id="skillCloud"></div>
+      </section>
+
+      <section class="section-shell" id="projects">
+        <div class="section-heading reveal">
+          <span class="section-index">03</span>
+          <div>
+            <p class="section-kicker">SELECTED WORK</p>
+            <h2>精选项目</h2>
+          </div>
+          <a class="text-link" data-link="github" href="#" target="_blank" rel="noreferrer">查看全部 →</a>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </section>
+
+      <section class="section-shell split-section" id="activity">
+        <div class="section-heading reveal">
+          <span class="section-index">04</span>
+          <div>
+            <p class="section-kicker">RECENT ACTIVITY</p>
+            <h2>最近动态</h2>
+          </div>
+        </div>
+        <div class="activity-layout">
+          <div class="activity-list reveal" id="activityList"></div>
+          <aside class="now-card glass-panel reveal">
+            <span class="now-label">NOW</span>
+            <h3 data-profile="nowTitle">现在在干嘛？</h3>
+            <p data-profile="nowText">休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。</p>
+            <div class="now-meta">
+              <span data-profile="learning">C++</span>
+              <span data-profile="location">中国 · CN</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact-section section-shell reveal" id="contact">
+        <div class="contact-card">
+          <p class="section-kicker">LET'S CONNECT</p>
+          <h2>有想法？一起聊聊。</h2>
+          <p>无论是项目合作、技术交流，还是单纯打个招呼，都欢迎联系我。</p>
+          <div class="contact-actions">
+            <a class="primary-button" data-link="email" href="#">
+              <span>发送邮件</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="secondary-button" data-link="website" href="#" target="_blank" rel="noreferrer">
+              个人网站
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <span>© <span id="year"></span> <span data-profile="name">星辉</span></span>
+      <span>Designed with curiosity · Hosted on GitHub Pages</span>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="返回顶部">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite">邮箱已复制</div>
+  </body>
+</html>
