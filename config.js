@@ -47,7 +47,7 @@ window.PROFILE = {
         "检查 VPN 出口信誉、DNS/IPv6 泄漏、Claude 网络入口与直连网速的 Windows 工具。",
       language: "Python",
       stars: "0",
-      url: "projects/vpn-purity-checker/",
+      url: "https://github.com/xinglight7/vpn-purity-checker",
       accent: "cyan",
     },
   ],
