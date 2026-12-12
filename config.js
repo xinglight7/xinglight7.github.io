@@ -62,7 +62,7 @@ window.PROFILE = {
     {
       title: "热量 AI",
       description:
-        "离线记录饮食、运动与体重，并让可选 AI 助手基于当天真实数据进行分析。",
+        "v1.4：离线记录饮食、运动与体重，新增常用 AI 服务商预设和更清晰的接口错误提示。",
       language: "Java / AI",
       stars: "0",
       url: "https://github.com/xinglight7/calorie-ai",
@@ -72,8 +72,8 @@ window.PROFILE = {
   activity: [
     {
       date: "最近",
-      title: "发布热量 AI Android 项目",
-      description: "将本地热量记录与可选的上下文 AI 助手整合到同一个 App。",
+      title: "发布热量 AI v1.4",
+      description: "新增常用 AI 服务商预设、官方/反代切换和更明确的接口错误提示。",
       tag: "RELEASE",
     },
     {
