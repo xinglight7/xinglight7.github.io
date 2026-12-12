@@ -50,8 +50,23 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/vpn-purity-checker",
       accent: "cyan",
     },
+    {
+      title: "热量账本",
+      description:
+        "离线、无账号的 Android 热量与体重记录工具，支持 MET 运动换算和趋势统计。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/calorie-tracker",
+      accent: "mint",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布热量账本 Android 项目",
+      description: "开源了离线饮食、运动、热量缺口与体重趋势应用。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布 VPN / IP 纯度检测工具",
