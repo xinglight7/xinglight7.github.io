@@ -84,6 +84,7 @@
     cyan: "rgba(103, 232, 249, .18)",
     violet: "rgba(180, 156, 255, .17)",
     mint: "rgba(116, 240, 189, .16)",
+    rose: "rgba(232, 121, 165, .18)",
   };
 
   if (projectGrid) {

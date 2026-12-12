@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 1,
+    repos: 3,
     followers: 0,
     stars: 0,
   },
@@ -59,8 +59,23 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/calorie-tracker",
       accent: "mint",
     },
+    {
+      title: "热量 AI",
+      description:
+        "离线记录饮食、运动与体重，并让可选 AI 助手基于当天真实数据进行分析。",
+      language: "Java / AI",
+      stars: "0",
+      url: "https://github.com/xinglight7/calorie-ai",
+      accent: "rose",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布热量 AI Android 项目",
+      description: "将本地热量记录与可选的上下文 AI 助手整合到同一个 App。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布热量账本 Android 项目",
