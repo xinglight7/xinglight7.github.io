@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 3,
+    repos: 4,
     followers: 0,
     stars: 0,
   },
@@ -68,8 +68,23 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/calorie-ai",
       accent: "rose",
     },
+    {
+      title: "Talkin 翻译助手",
+      description:
+        "v2.0：在 Talkin 中提供悬浮翻译面板，支持乌兹别克语、英语、日语与三种翻译风格。",
+      language: "Java / Android",
+      stars: "0",
+      url: "https://github.com/xinglight7/talkin-translator",
+      accent: "violet",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布 Talkin 翻译助手 v2.0",
+      description: "为 Talkin 添加悬浮翻译面板、三种目标语言和可控的翻译语气。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布热量 AI v1.4",
