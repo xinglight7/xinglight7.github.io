@@ -62,7 +62,7 @@ window.PROFILE = {
     {
       title: "热量 AI",
       description:
-        "v1.4：离线记录饮食、运动与体重，新增常用 AI 服务商预设和更清晰的接口错误提示。",
+        "v1.9：新增千焦换算、目标体重预测、复制昨天记录、CSV 导出，并强化备份与 AI 上下文可靠性。",
       language: "Java / AI",
       stars: "0",
       url: "https://github.com/xinglight7/calorie-ai",
@@ -87,8 +87,8 @@ window.PROFILE = {
     },
     {
       date: "最近",
-      title: "发布热量 AI v1.4",
-      description: "新增常用 AI 服务商预设、官方/反代切换和更明确的接口错误提示。",
+      title: "发布热量 AI v1.9",
+      description: "新增千焦换算、目标体重预测、月度 CSV 导出，并修复备份和 AI 上下文问题。",
       tag: "RELEASE",
     },
     {
