@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 4,
+    repos: 6,
     followers: 0,
     stars: 0,
   },
@@ -77,8 +77,24 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/talkin-translator",
       accent: "violet",
     },
+    {
+      title: "馋停 · 嘴馋刹车",
+      description:
+        "v2.1：减肥嘴馋时的 Android 小工具——6 问分清真饿还是嘴馋，再把这一口的代价算清楚。完全离线、无账号、无网络权限。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/crave-pause",
+      accent: "cyan",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布馋停 · 嘴馋刹车 v2.1",
+      description:
+        "减肥嘴馋时的离线 Android 小工具：6 问必要性判断、10 分钟倒计时、53 条食物与代价页，支持深浅两套主题。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布 Talkin 翻译助手 v2.0",
