@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 6,
+    repos: 7,
     followers: 0,
     stars: 0,
   },
@@ -86,8 +86,24 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/crave-pause",
       accent: "cyan",
     },
+    {
+      title: "耳语调音 · ASMR Comfort",
+      description:
+        "v1.3：戴耳机听 ASMR 时的 Android 全局调音工具——七种预设曲线、3D 环绕 · 空间、高清臻音 · 细节，配限幅器与小声补偿。完全离线、无网络权限、不 Root。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/asmr-comfort",
+      accent: "mint",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布耳语调音 v1.3",
+      description:
+        "戴耳机听 ASMR 时的 Android 全局调音工具：七种预设曲线、3D 环绕 · 空间与高清臻音 · 细节，完全离线、无网络权限。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布馋停 · 嘴馋刹车 v2.1",
