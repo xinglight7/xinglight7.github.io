@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 7,
+    repos: 9,
     followers: 0,
     stars: 0,
   },
@@ -95,8 +95,40 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/asmr-comfort",
       accent: "mint",
     },
+    {
+      title: "持仓看板",
+      description:
+        "v1.8：把手机里的基金、股票持仓放进一屏的 Android 小工具——自动查公开行情、算收益，画 7/30/90/180 天收益曲线与日周月 K 线，集中看持仓公告。不登录、不接账号、不接交易。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/portfolio-board",
+      accent: "rose",
+    },
+    {
+      title: "散步记",
+      description:
+        "v2.0：陪你把每一次散步记下来的 Android 小工具——逐秒计时、GPS 轨迹与真实地图、配速与热量估算，还有照片、日记、心情、听歌与天气。记录离线可用，数据只在本机。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/walklog",
+      accent: "mint",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布散步记 v2.0",
+      description:
+        "逐秒计时、GPS 轨迹与真实地图、配速与热量估算，加上照片 / 日记 / 心情 / 听歌 / 天气；记录离线可用，数据只在本机。",
+      tag: "RELEASE",
+    },
+    {
+      date: "最近",
+      title: "发布持仓看板 v1.8",
+      description:
+        "把基金、股票持仓放进一屏：自动查公开行情、算收益、画收益曲线与 K 线，集中看持仓公告；不登录、不接交易。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布耳语调音 v1.3",
