@@ -23,7 +23,7 @@ window.PROFILE = {
   nowTitle: "现在在干嘛？",
   nowText: "休眠中。偶尔写点 C++，顺便折腾 Linux、网络和代理工具。",
   stats: {
-    repos: 9,
+    repos: 10,
     followers: 0,
     stars: 0,
   },
@@ -113,8 +113,24 @@ window.PROFILE = {
       url: "https://github.com/xinglight7/walklog",
       accent: "mint",
     },
+    {
+      title: "读屏答题",
+      description:
+        "v1.3：在别的 App 里遇到题目，点一下悬浮球就把答案浮在屏幕上的 Android 小工具——文字读屏 + Android 11+ 截图读屏（字体加密乱码自动回退），自己填 DeepSeek 官方或任意反代地址与 API Key。无账号、无服务器、无统计。",
+      language: "Java / WebView",
+      stars: "0",
+      url: "https://github.com/xinglight7/quizhelp",
+      accent: "violet",
+    },
   ],
   activity: [
+    {
+      date: "最近",
+      title: "发布读屏答题 v1.3",
+      description:
+        "在别的 App 里遇到题目，点一下悬浮球就把答案浮在屏幕上的 Android 小工具：文字读屏 + Android 11+ 截图读屏，字体加密乱码自动回退，答案自动清理 Markdown/LaTeX。",
+      tag: "RELEASE",
+    },
     {
       date: "最近",
       title: "发布散步记 v2.0",
